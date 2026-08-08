@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akaash Karvannan — UI/UX Designer</title>
+<meta name="description" content="Akaash Karvannan is a UI/UX designer crafting research-driven, premium digital products. Explore case studies in productivity, ecommerce, AI/AR, spatial computing and wearable design.">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Bootstrap Grid -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Custom styles -->
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/animations.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+<!-- Scroll progress -->
+<div class="scroll-progress" aria-hidden="true"><span id="scrollProgressBar"></span></div>
+
+<!-- Cursor dot (desktop only) -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="site-nav" id="siteNav">
+  <div class="container nav-inner">
+    <a href="#top" class="nav-logo" data-cursor="text">AK<span class="dot">.</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about" data-scroll-target="about">About</a>
+      <a href="#work" data-scroll-target="work">Work</a>
+      <a href="#skills" data-scroll-target="skills">Skills</a>
+      <a href="#contact" data-scroll-target="contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <button class="theme-toggle magnetic" id="siteThemeToggle" aria-label="Toggle dark mode">
+        <svg class="icon-sun" width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="3.2" stroke="currentColor" stroke-width="1.3"/><path d="M8 1v1.6M8 13.4V15M15 8h-1.6M2.6 8H1M12.7 3.3l-1.13 1.13M4.43 11.57L3.3 12.7M12.7 12.7l-1.13-1.13M4.43 4.43L3.3 3.3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+        <svg class="icon-moon" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.5 9.5A5.8 5.8 0 116.5 2.5a4.6 4.6 0 007 7z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+      </button>
+      <a href="assets/Akaash_Karvannan_Resume.pdf" download class="btn-pill btn-nav-resume magnetic">
+        <span>Resume</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy reveal-up">
+        <p class="eyebrow">UI / UX Designer — Product Thinker</p>
+        <h1 class="hero-title">
+          Akaash<br>Karvannan
+        </h1>
+        <p class="hero-lede">
+          I design interfaces that turn research into clarity — for productivity tools,
+          commerce, AI, spatial computing and wearables. Currently seeking my first
+          full-time role as a Product / UI-UX Designer.
+        </p>
+        <div class="hero-actions">
+          <a href="#work" class="btn-primary magnetic" data-scroll-target="work">
+            <span>View Projects</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="assets/Akaash_Karvannan_Resume.pdf" download class="btn-secondary magnetic">
+            <span>Download Resume</span>
+          </a>
+        </div>
+        <div class="hero-meta">
+          <div class="hero-meta-item">
+            <span class="hero-meta-num" data-counter="5">0</span>
+            <span class="hero-meta-label">Case studies</span>
+          </div>
+          <div class="hero-meta-divider"></div>
+          <div class="hero-meta-item">
+            <span class="hero-meta-num" data-counter="3">0</span>
+            <span class="hero-meta-label">Platforms explored</span>
+          </div>
+          <div class="hero-meta-divider"></div>
+          <div class="hero-meta-item">
+            <span class="hero-meta-num-text">Chennai, IN</span>
+            <span class="hero-meta-label">Based in</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal-up" data-delay="150">
+        <div class="hero-portrait-wrap" id="heroStack">
+          <div class="hero-portrait-decor" aria-hidden="true"></div>
+          <div class="hero-portrait">
+            <img src="assets/images/profile.jpg" alt="Akaash Karvannan, UI/UX Designer">
+          </div>
+          <div class="hero-badge">
+            <span class="pulse-dot"></span> Open to work
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="scroll-cue" id="scrollCue" aria-label="Scroll down">
+      <span></span>
+    </button>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="row gy-5">
+        <div class="col-lg-5 reveal-up">
+          <p class="eyebrow">About</p>
+          <h2 class="section-title">Design that starts with listening, not with pixels.</h2>
+        </div>
+        <div class="col-lg-7 reveal-up" data-delay="100">
+          <p class="about-text">
+            I'm a UI/UX designer and fresher based in Chennai, drawn to the parts of a
+            product that people never notice when they're done well — the moment a flow
+            stops asking questions, the screen that earns trust instead of demanding it.
+            Composed under pressure and persistent with ambiguity, I care most about
+            collaborating closely with teams to ship work that actually holds up in
+            someone's hands.
+          </p>
+          <p class="about-text">
+            My process leans on research before decisions and restraint over decoration —
+            five case studies across productivity, commerce, AI/AR, spatial computing and
+            wearables have taught me the same lesson from five different angles: the best
+            interface is the one the user stops noticing.
+          </p>
+
+          <div class="about-grid">
+            <div class="about-block">
+              <h3 class="about-block-title">Education</h3>
+              <ul class="about-list about-list-edu">
+                <li>
+                  <span class="course-name">UI/UX Mastery</span>
+                  <span class="edu-meta">2026 — WebD School, Chennai</span>
+                </li>
+                <li>
+                  <span class="course-name">Full Professional 3D &amp; VFX Course</span>
+                  <span class="edu-meta">2022–25 — Pixelloid Studios, Hyderabad</span>
+                </li>
+                <li>
+                  <span class="course-name">B.Sc Visual Communication</span>
+                  <span class="edu-meta">2018–21 — Hindustan Institute of Technology &amp; Science, Kancheepuram</span>
+                </li>
+              </ul>
+            </div>
+            <div class="about-block">
+              <h3 class="about-block-title">Software</h3>
+              <ul class="about-list about-list-inline">
+                <li>Figma</li><li>Photoshop</li><li>Illustrator</li><li>Maya</li>
+                <li>ChatGPT</li><li>Gemini</li><li>Claude</li><li>Lovable AI</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURED WORK ============ -->
+  <section class="work" id="work">
+    <div class="container">
+      <div class="work-head reveal-up">
+        <p class="eyebrow">Featured Work</p>
+        <h2 class="section-title">Six products. Six different problems to earn trust.</h2>
+      </div>
+
+      <div class="project-list" id="projectList">
+        <!-- injected by projects.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS / CAPABILITIES ============ -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="row gy-5">
+        <div class="col-lg-5 reveal-up">
+          <p class="eyebrow">Capabilities</p>
+          <h2 class="section-title">What I bring to a product team.</h2>
+          <p class="about-text">
+            Design skill means little without the habits around it — how I research,
+            how I communicate, and how I hold a bar when timelines get tight.
+          </p>
+        </div>
+        <div class="col-lg-7 reveal-up" data-delay="100">
+          <div class="skills-grid">
+            <div class="skill-card">
+              <h3>UX Practice</h3>
+              <div class="pill-row">
+                <span class="pill">User Research</span>
+                <span class="pill">Wireframing</span>
+                <span class="pill">Prototyping</span>
+                <span class="pill">Design Systems</span>
+                <span class="pill">Information Architecture</span>
+                <span class="pill">Usability Testing</span>
+              </div>
+            </div>
+            <div class="skill-card">
+              <h3>Working style</h3>
+              <div class="pill-row">
+                <span class="pill">Effective Communication</span>
+                <span class="pill">Problem Solving</span>
+                <span class="pill">Critical Thinking</span>
+                <span class="pill">Collaboration</span>
+                <span class="pill">Empathy</span>
+                <span class="pill">Adaptability</span>
+                <span class="pill">Attention to Detail</span>
+                <span class="pill">Accountability</span>
+                <span class="pill">Curiosity</span>
+                <span class="pill">Time Management</span>
+              </div>
+            </div>
+            <div class="skill-card">
+              <h3>Languages</h3>
+              <div class="pill-row">
+                <span class="pill">Tamil — Native</span>
+                <span class="pill">English — Fluent</span>
+                <span class="pill">Telugu — Intermediate</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-inner reveal-up">
+        <p class="eyebrow">Get in Touch</p>
+        <h2 class="section-title contact-title">Have a product that needs a clearer interface? Let's talk.</h2>
+        <a href="mailto:akaash.karvannan00@gmail.com" class="contact-email magnetic">
+          akaash.karvannan00@gmail.com
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M12 5l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+
+        <div class="contact-links">
+          <a href="https://www.linkedin.com/in/akaash-karvannan-567643215" target="_blank" rel="noopener" class="contact-link magnetic">LinkedIn</a>
+          <a href="https://www.behance.net/akaashkarvannan" target="_blank" rel="noopener" class="contact-link magnetic">Behance</a>
+          <a href="https://www.instagram.com/_designsby.ak_" target="_blank" rel="noopener" class="contact-link magnetic">Instagram</a>
+          <a href="assets/Akaash_Karvannan_Resume.pdf" download class="contact-link magnetic">Download Resume</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span class="footer-copy">© <span id="year"></span> Akaash Karvannan. Designed &amp; built with care.</span>
+    <div class="footer-social">
+      <a href="https://www.linkedin.com/in/akaash-karvannan-567643215" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.behance.net/akaashkarvannan" target="_blank" rel="noopener">Behance</a>
+      <a href="https://www.instagram.com/_designsby.ak_" target="_blank" rel="noopener">Instagram</a>
+    </div>
+    <button class="back-to-top magnetic" id="backToTop" aria-label="Back to top">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 13V3M3 7l5-5 5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+</footer>
+
+<!-- ============ PROJECT MODAL ============ -->
+<div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="modal-scroll" id="modalScroll">
+    <div class="modal-floating-bar">
+      <button class="modal-close magnetic" id="modalClose" aria-label="Back to portfolio">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M14 9H4M8 4L3 9l5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+    <article class="modal-content" id="modalContent">
+      <!-- injected by projects.js -->
+    </article>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/projects.js"></script>
+<script src="assets/js/animations.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

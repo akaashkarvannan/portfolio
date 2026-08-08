@@ -1,0 +1,104 @@
+/* =========================================================
+   AKAASH KARVANNAN — PORTFOLIO
+   Animations & micro-interactions
+   ========================================================= */
+
+/* ---- Scroll reveal ---- */
+.reveal-up{
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity .9s var(--ease), transform .9s var(--ease);
+  transition-delay: calc(var(--reveal-delay, 0ms));
+}
+.reveal-up.in-view{
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-up[data-delay]{ }
+
+/* stagger children of a list automatically */
+.stagger-item{
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity .7s var(--ease), transform .7s var(--ease);
+}
+.stagger-item.in-view{ opacity: 1; transform: translateY(0); }
+
+@media (prefers-reduced-motion: reduce){
+  .reveal-up, .stagger-item{ opacity:1 !important; transform:none !important; transition:none !important; }
+}
+
+/* ---- Magnetic buttons ---- */
+.magnetic{ will-change: transform; }
+
+/* ---- Nav link underline handled in style.css; hero card float ---- */
+@keyframes floatCard{
+  0%, 100%{ transform: translateY(0); }
+  50%{ transform: translateY(-16px); }
+}
+.hero-portrait{ animation: floatCard 7s ease-in-out infinite; }
+.hero-portrait-decor{ animation: floatCard 9s ease-in-out infinite reverse; }
+
+@media (prefers-reduced-motion: reduce){
+  .hero-portrait, .hero-portrait-decor{ animation: none; }
+}
+
+/* ---- Nav underline active state pulse on load ---- */
+.nav-logo{ transition: transform .4s var(--ease); }
+.nav-logo:hover{ transform: translateY(-1px); }
+
+/* ---- Project card entrance stagger ---- */
+.project-card{
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity .8s var(--ease), transform .8s var(--ease), background .4s var(--ease);
+}
+.project-card.in-view{ opacity: 1; transform: translateY(0); }
+
+/* ---- Modal open/content fade ---- */
+.modal-content{
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity .6s var(--ease) .15s, transform .6s var(--ease) .15s;
+}
+.project-modal.open .modal-content{ opacity: 1; transform: translateY(0); }
+
+.modal-block{
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity .8s var(--ease), transform .8s var(--ease);
+}
+.modal-block.in-view{ opacity: 1; transform: translateY(0); }
+
+/* ---- Skill pill hover pop ---- */
+.pill{ will-change: transform; }
+.pill:hover{ transform: translateY(-2px); }
+
+/* ---- Back to top ---- */
+.back-to-top{
+  opacity: 0; visibility: hidden; transform: translateY(8px);
+  transition: opacity .35s var(--ease), transform .35s var(--ease), visibility 0s linear .35s, background .3s var(--ease), border-color .3s var(--ease), color .3s var(--ease);
+}
+.back-to-top.show{ opacity: 1; visibility: visible; transform: translateY(0); transition-delay: 0s; }
+
+/* ---- Cursor hover states ---- */
+.cursor-ring{ will-change: transform, width, height; }
+
+/* ---- Image zoom already in style.css via .project-thumb img; extend to modal images ---- */
+.modal-media{ overflow: hidden; border-radius: var(--radius-l); border: 1px solid var(--border); }
+.modal-media img{ transition: transform 1s var(--ease); }
+.modal-media:hover img{ transform: scale(1.04); }
+
+/* ---- Loading fade for whole page ---- */
+body.loaded .hero-copy, body.loaded .hero-visual{ animation: none; }
+
+/* ---- Soft ambient background drift (about/skills sections) ---- */
+.about::after, .skills::after{
+  content:'';
+  position:absolute;
+}
+
+/* ---- Mobile nav open animation ---- */
+.nav-links{
+  transition: transform .5s var(--ease), opacity .4s var(--ease);
+}
